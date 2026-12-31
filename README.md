@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Profile Avatar: Spinning Gradient Ring + Pulsing Glow -->
-<img src="assets/avatar-badge.svg" width="180" height="180" alt="Abdul Waheed avatar" />
+
 
 <br><br>
 
@@ -21,13 +21,13 @@
 <a href="https://portfolio-abdul-waheed-dev.vercel.app"><img src="https://img.shields.io/badge/Live_Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=8b5cf6" alt="Portfolio" /></a>
 <a href="https://linkedin.com/in/abdulwaheed-dev"><img src="https://img.shields.io/badge/LinkedIn-0f172a?style=for-the-badge&logo=linkedin&logoColor=3b82f6" alt="LinkedIn" /></a>
 <a href="https://github.com/Abdul221221-tech"><img src="https://img.shields.io/badge/GitHub-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="mailto:abdulwaheed221221@gmail.com"><img src="https://img.shields.io/badge/Gmail-0f172a?style=for-the-badge&logo=gmail&logoColor=ef4444" alt="Email" /></a>
+
 
 </div>
 
 <br>
 
-<img src="assets/divider.svg" width="100%" height="4" alt="" />
+
 
 ## 👨‍💻 About Me
 
@@ -36,7 +36,6 @@ I'm a **Full-Stack & AI/ML Developer** who loves turning machine learning models
 | | |
 |---|---|
 | 🎓 **Education** | B.Tech CSE (AI & ML), Lamrin Tech Skills University, Punjab — 2023–2027 |
-| 📍 **Location** | Ayodhya, Uttar Pradesh, India |
 | 💡 **Currently Learning** | React.js, Next.js, AI Agents, Generative AI, Cloud Tech |
 | 🎯 **Interests** | AI/ML · Web Dev · Open Source · Data Science · UI/UX |
 
@@ -78,9 +77,20 @@ I'm a **Full-Stack & AI/ML Developer** who loves turning machine learning models
 
 <br>
 
-<img src="assets/divider.svg" width="100%" height="4" alt="" />
+
 
 ## 🚀 Featured Projects
+
+### NOVA E-Commerce
+Full-stack marketplace project exploring customer and seller workflows with Next.js and Supabase.
+
+[View repository](https://github.com/Abdul221221-tech/NOVA_Ecommerce)
+
+### Motorverse
+3D automotive marketplace project.
+
+[View repository](https://github.com/Abdul221221-tech/motorverse-3d-marketplace)
+
 
 <table>
 <tr><td width="100%">
@@ -162,16 +172,15 @@ A collection of full-stack apps — e-commerce clone, resource-sync portal, and 
 
 ## ⚡ Quick Info
 
-- 🔭 **Currently working on:** ATS Resume Analyzer and expanding my AI/ML project portfolio
+- 🔭 **Currently working on:** NOVA E-Commerce, Motorverse and AI/ML projects
 - 🌱 **Currently leveling up in:** Advanced Next.js, AI Agents, and cloud deployment (AWS/GCP)
 - 👯 **Open to collaborating on:** AI/ML tools, full-stack web apps, and open-source projects
 - 💬 **Ask me about:** Python, Machine Learning, React/Next.js, or data analysis
-- 📫 **Reach me at:** [abdulwaheed221221@gmail.com](mailto:abdulwaheed221221@gmail.com)
 - ⚡ **Fun fact:** I like turning research and raw data into products people can actually use
 
 <br>
 
-<img src="assets/divider.svg" width="100%" height="4" alt="" />
+
 
 ## 🤝 Let's Collaborate!
 
@@ -182,7 +191,7 @@ A collection of full-stack apps — e-commerce clone, resource-sync portal, and 
 <br>
 
 <a href="https://linkedin.com/in/abdulwaheed-dev"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0f172a?style=for-the-badge&logo=linkedin&logoColor=3b82f6" alt="LinkedIn" /></a>
-<a href="mailto:abdulwaheed221221@gmail.com"><img src="https://img.shields.io/badge/Send_An_Email-0f172a?style=for-the-badge&logo=gmail&logoColor=ef4444" alt="Email Me" /></a>
+
 
 <br><br>
 
