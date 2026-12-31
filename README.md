@@ -198,3 +198,21 @@ A collection of full-stack apps — e-commerce clone, resource-sync portal, and 
 ⭐ *Thanks for stopping by — feel free to fork any repo you find useful!*
 
 </div>
+
+
+## Project directory
+
+- [my_portfolio](https://github.com/Abdul221221-tech/my_portfolio)
+- [credit-risk-prediction-with-dataset](https://github.com/Abdul221221-tech/credit-risk-prediction-with-dataset)
+- [Color_gradeint](https://github.com/Abdul221221-tech/Color_gradeint)
+- [LocalStorage-Object-Manager](https://github.com/Abdul221221-tech/LocalStorage-Object-Manager)
+- [javascript-todo-list](https://github.com/Abdul221221-tech/javascript-todo-list)
+- [stopwatch-web-app](https://github.com/Abdul221221-tech/stopwatch-web-app)
+- [Portfolio_Abdul_waheed_dev](https://github.com/Abdul221221-tech/Portfolio_Abdul_waheed_dev)
+- [ats-resume-analyzer](https://github.com/Abdul221221-tech/ats-resume-analyzer)
+- [gradient](https://github.com/Abdul221221-tech/gradient)
+- [FrontendResume_amazone](https://github.com/Abdul221221-tech/FrontendResume_amazone)
+- [REACT_REVISION_SERIESDAY1](https://github.com/Abdul221221-tech/REACT_REVISION_SERIESDAY1)
+- [react-revision-journey](https://github.com/Abdul221221-tech/react-revision-journey)
+- [NOVA_Ecommerce](https://github.com/Abdul221221-tech/NOVA_Ecommerce)
+- [motorverse-3d-marketplace](https://github.com/Abdul221221-tech/motorverse-3d-marketplace)
